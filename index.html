@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kewal Patel — Software Engineer</title>
+  <meta name="description"
+    content="Kewal Patel — Software Engineer specializing in Node.js, Python, Angular, MySQL, applied AI workflows, and ASP.NET Core." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Minimalist Editorial Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="site-logo">
+        <span class="logo-dot"></span>
+        <span id="brand-name">Kewal Patel</span>
+      </a>
+
+      <ul class="site-nav">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-btn" type="button">DARK MODE</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="live-dot"></span>
+            <span id="hero-eyebrow">SOFTWARE ENGINEER — MUMBAI / INDIA</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span id="hero-headline-main">Building enterprise systems, backend APIs &amp;</span>
+            <em id="hero-headline-accent">applied AI workflows.</em>
+          </h1>
+
+          <p id="hero-summary" class="hero-lead">
+            Software Engineer with nearly 3 years of experience developing enterprise web applications, backend
+            services, workflow automation solutions, and AI-enabled business applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-solid">View Selected Work ↓</a>
+            <a href="#contact" class="btn btn-ghost">Direct Contact</a>
+            <a id="hero-resume-btn" href="documents/KewalPatel-CV.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-ghost" style="display: none;">Resume / CV ↗</a>
+          </div>
+
+          <div id="hero-metrics" class="metrics-bar"></div>
+        </div>
+
+        <!-- Portrait & Architectural Engineering Dossier Card -->
+        <aside class="dossier-card" aria-label="Technical Overview">
+          <div class="portrait-frame">
+            <img id="hero-portrait" class="portrait-img" alt="Kewal Patel" />
+          </div>
+          <div class="dossier-body">
+            <div class="dossier-header">
+              <span class="dossier-title">Engineering Profile</span>
+              <span class="chip">v2026</span>
+            </div>
+
+            <div class="dossier-list">
+              <div class="dossier-row">
+                <span class="dossier-label">Current Role</span>
+                <span id="dossier-role" class="dossier-val">Software Developer @ Mverse Technologies</span>
+              </div>
+              <div class="dossier-row">
+                <span class="dossier-label">Core Architecture</span>
+                <span id="dossier-stack" class="dossier-val">Node.js, Python, Angular, MySQL, ASP.NET Core</span>
+              </div>
+              <div class="dossier-row">
+                <span class="dossier-label">AI &amp; Data Systems</span>
+                <span id="dossier-ai" class="dossier-val">OpenAI GPT-4o, Document Extraction, Prompt Engineering</span>
+              </div>
+              <div class="dossier-row">
+                <span class="dossier-label">Academic Background</span>
+                <span id="dossier-edu" class="dossier-val">B.E. Computer Engineering (8.6 CGPA) · MBA (Pursuing)</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-block">
+      <div class="section-top">
+        <div>
+          <span class="section-index">01 / Career History</span>
+          <h2 class="section-heading">Professional Experience</h2>
+        </div>
+      </div>
+
+      <div id="experience-list"></div>
+    </section>
+
+    <!-- Technical Capabilities Matrix -->
+    <section id="capabilities" class="section-block">
+      <div class="section-top">
+        <div>
+          <span class="section-index">02 / Technical Stack</span>
+          <h2 class="section-heading">Core Capabilities &amp; Tooling</h2>
+        </div>
+      </div>
+
+      <div id="skills-matrix" class="skills-table"></div>
+    </section>
+
+    <!-- Selected Work / Interactive Index -->
+    <section id="work" class="section-block">
+      <div class="section-top">
+        <div>
+          <span class="section-index">03 / Selected Systems</span>
+          <h2 class="section-heading">Production Architecture &amp; Case Studies</h2>
+        </div>
+        <p style="color: var(--text-secondary); font-size: 0.92rem; max-width: 380px;">
+          Click any system row below to inspect its architectural breakdown, technologies, tools, skills, and outcomes.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div id="project-pills" class="filter-pills"></div>
+        <input type="search" id="project-search" class="search-box"
+          placeholder="Filter by technology, tool, or skill..." aria-label="Filter projects" />
+      </div>
+
+      <div id="projects-ledger" class="project-ledger"></div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-block">
+      <div class="section-top">
+        <div>
+          <span class="section-index">04 / Academic Foundation</span>
+          <h2 class="section-heading">Education &amp; Certifications</h2>
+        </div>
+      </div>
+
+      <div id="education-grid" class="edu-grid"></div>
+      <div id="documents-shelf" class="documents-shelf"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block" style="border-bottom: none;">
+      <div class="section-top">
+        <div>
+          <span class="section-index">05 / Correspondence</span>
+          <h2 class="section-heading">Initiate a Conversation</h2>
+        </div>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-direct">
+          <div class="contact-line">
+            <span>Electronic Mail</span>
+            <a id="contact-email" href="mailto:Kwlptl123@gmail.com">Kwlptl123@gmail.com</a>
+          </div>
+          <div class="contact-line">
+            <span>Telephone / Direct</span>
+            <a id="contact-phone" href="tel:+918454002950">+91 8454002950</a>
+          </div>
+          <div class="contact-line">
+            <span>Base Location</span>
+            <strong id="contact-location">India</strong>
+          </div>
+          <div id="contact-socials-line" class="contact-line" style="display: none; border-bottom: none;">
+            <span>Social Profiles</span>
+            <div id="contact-socials" class="contact-socials"></div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="field">
+            <label for="c-name">Your Name</label>
+            <input type="text" id="c-name" name="name" class="input-control" required />
+          </div>
+          <div class="field">
+            <label for="c-email">Your Email</label>
+            <input type="email" id="c-email" name="email" class="input-control" required />
+          </div>
+          <div class="field">
+            <label for="c-msg">Project or Role Details</label>
+            <textarea id="c-msg" name="message" class="input-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid">Send Message →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© 2026 <span id="footer-owner">Kewal Patel</span>. All rights reserved.</div>
+      <div style="font-family: var(--font-mono); font-size: 0.78rem;">Software &amp; AI Engineering</div>
+    </div>
+  </footer>
+
+  <!-- Hidden URL Content Manager (No frontend links or hints; only opens when URL has #admin or ?portal=admin) -->
+  <div id="cms-backdrop" class="cms-backdrop" role="dialog" aria-modal="true">
+    <div class="cms-window">
+      <div class="cms-topbar">
+        <h2>CONTENT MANAGER</h2>
+        <button id="cms-close-btn" class="btn btn-ghost btn-sm" type="button">Close</button>
+      </div>
+
+      <div class="cms-body">
+        <div id="cms-lock" style="max-width: 360px; margin: 2rem auto; text-align: center;">
+          <h3 style="margin-bottom: 0.75rem;">Enter Passcode</h3>
+          <form id="cms-unlock-form">
+            <input type="text" name="username" value="admin" autocomplete="username" style="display:none;"
+              aria-hidden="true" />
+            <div class="field">
+              <input type="password" id="cms-pin-input" autocomplete="current-password" class="input-control"
+                placeholder="Passcode" style="text-align: center; letter-spacing: 0.2em;" required />
+            </div>
+            <p id="cms-pin-err" style="color: #d93829; font-size: 0.82rem; display: none; margin-bottom: 0.75rem;">
+              Invalid passcode.
+            </p>
+            <button type="submit" class="btn btn-solid" style="width: 100%; justify-content: center;">Unlock</button>
+          </form>
+        </div>
+
+        <div id="cms-main" style="display: none;">
+          <div class="cms-tabs">
+            <button class="pill-btn cms-tab-btn active" data-tab="projects" type="button">Projects</button>
+            <button class="pill-btn cms-tab-btn" data-tab="experience" type="button">Experience</button>
+            <button class="pill-btn cms-tab-btn" data-tab="skills" type="button">Capabilities</button>
+            <button class="pill-btn cms-tab-btn" data-tab="education" type="button">Education</button>
+            <button class="pill-btn cms-tab-btn" data-tab="documents" type="button">Documents</button>
+            <button class="pill-btn cms-tab-btn" data-tab="socials" type="button">Socials &amp; Footer</button>
+            <button class="pill-btn cms-tab-btn" data-tab="profile" type="button">Profile &amp; Metrics</button>
+            <button class="pill-btn cms-tab-btn" data-tab="settings" type="button">Backup &amp; PIN</button>
+          </div>
+          <div id="cms-panel"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-banner" class="toast-banner">Saved</div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
